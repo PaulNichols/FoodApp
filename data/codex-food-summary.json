@@ -5,8 +5,8 @@
   "source": "FoodApp repository data",
   "window": {
     "days": 31,
-    "startDate": "2026-11-02",
-    "endDate": "2026-12-02"
+    "startDate": "2026-11-03",
+    "endDate": "2026-12-03"
   },
   "totals": {
     "loggedDays": 0,
@@ -34,6 +34,10 @@
     "daysWithDailyNotes": 0
   },
   "days": [
+    {
+      "date": "2026-12-03",
+      "logged": false
+    },
     {
       "date": "2026-12-02",
       "logged": false
@@ -152,10 +156,6 @@
     },
     {
       "date": "2026-11-03",
-      "logged": false
-    },
-    {
-      "date": "2026-11-02",
       "logged": false
     }
   ]
