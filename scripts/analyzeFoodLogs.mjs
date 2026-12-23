@@ -9,8 +9,7 @@ const model = process.env.OPENAI_FOOD_ANALYSIS_MODEL?.trim() || 'gpt-4.1-mini';
 const maxDays = Number.parseInt(process.env.FOOD_ANALYSIS_DAYS ?? '31', 10);
 
 if (!apiKey) {
-  console.log('OPENAI_API_KEY is not set; skipping food photo analysis.');
-  process.exit(0);
+  throw new Error('Missing OPENAI_API_KEY.');
 }
 
 const dataRoot = path.join(repoRoot, 'data');
@@ -239,6 +238,7 @@ async function analyseDay(day, candidates) {
     },
     body: JSON.stringify({
       model,
+      store: false,
       input: [
         {
           role: 'user',
@@ -290,8 +290,10 @@ async function analyseDay(day, candidates) {
   });
 
   if (!response.ok) {
-    const errorBody = await response.text();
-    throw new Error(`OpenAI food analysis failed (${response.status}): ${errorBody}`);
+    const failure = await response.json().catch(() => ({}));
+    const code = failure.error?.code;
+    const reason = typeof code === 'string' && /^[a-z_]+$/.test(code) ? code : 'request failed';
+    throw new Error(`OpenAI food analysis failed (${response.status}, ${reason}).`);
   }
 
   const payload = await response.json();
