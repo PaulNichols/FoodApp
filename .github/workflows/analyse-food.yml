@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 concurrency:
   group: food-analysis
@@ -18,35 +19,41 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
-          cache: npm
+          package-manager-cache: false
 
-      - name: Install dependencies
-        run: npm ci
+      - name: Authenticate to Azure using GitHub OIDC
+        uses: azure/login@514eba5804f0f7e4d1ff10eb33856fe14bc5f3f2 # v2.3.2
+        with:
+          client-id: ${{ secrets.FOOD_AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.FOOD_AZURE_TENANT_ID }}
+          allow-no-subscriptions: true
 
-      - name: Check model with isolated sample data
-        if: github.event_name == 'workflow_dispatch'
-        run: node scripts/checkFoodAnalysis.mjs
+      - name: Analyse food logs with Azure OpenAI
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_FOOD_ANALYSIS_MODEL: ${{ vars.OPENAI_FOOD_ANALYSIS_MODEL || 'gpt-4.1-mini' }}
-
-      - name: Analyse food logs
-        run: npm run analyse:food
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_FOOD_ANALYSIS_MODEL: ${{ vars.OPENAI_FOOD_ANALYSIS_MODEL || 'gpt-4.1-mini' }}
+          AZURE_OPENAI_ENDPOINT: ${{ secrets.FOOD_AZURE_ENDPOINT }}
+          OPENAI_FOOD_ANALYSIS_MODEL: ${{ secrets.FOOD_AZURE_DEPLOYMENT }}
+        run: |
+          set -euo pipefail
+          : "${AZURE_OPENAI_ENDPOINT:?Missing Azure endpoint}" "${OPENAI_FOOD_ANALYSIS_MODEL:?Missing deployment}"
+          token="$(az account get-access-token --resource https://cognitiveservices.azure.com/ --query accessToken --output tsv)"
+          echo "::add-mask::$token"
+          export OPENAI_API_KEY="$token"
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            node scripts/checkFoodAnalysis.mjs
+          fi
+          node scripts/analyzeFoodLogs.mjs
 
       - name: Apply food data retention
-        run: npm run cleanup:food
+        run: node scripts/cleanupFoodRetention.mjs
 
       - name: Build Codex food summary
-        run: npm run summarise:food
+        run: node scripts/buildFoodSummary.mjs
 
       - name: Commit analysis updates
         if: github.ref == 'refs/heads/main'

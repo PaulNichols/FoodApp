@@ -172,26 +172,11 @@ Optional environment variable:
 
 ## Scheduled Food Analysis
 
-The active scheduled analyser is the Codex automation:
+GitHub Actions runs [Analyse food logs](../../actions/workflows/analyse-food.yml) daily at 8:30 pm Brisbane time. It checks the last 31 calendar days for new or changed entries, preserves manual estimates, applies one-month retention and rebuilds `data/codex-food-summary.json`. Only updated data and photos are committed. Keep the local Codex schedule paused while GitHub handles this job.
 
-```text
-FoodApp Daily Food Analysis
-```
+Meal descriptions, notes and photos are sent to Azure OpenAI with response storage disabled. The workflow uses GitHub OIDC on `main` with a dedicated managed identity. The only granted operation is creating responses on the model account. The workflow needs no permanent API key. To provision the identity and repository settings, use `scripts/configureFoodIdentity.ps1` with the intended subscription, resource group, account and deployment.
 
-It runs daily at 8:35 PM Australia/Brisbane, reads recent `/data` JSON files and matching `/photos` files, estimates meal/snack names and calories, runs retention cleanup, rebuilds `data/codex-food-summary.json`, and commits updated data back to the repository.
-
-The older GitHub Actions workflow `.github/workflows/analyse-food.yml` is currently disabled manually because its OpenAI API key run failed with quota. Do not re-enable it unless you want GitHub Actions to take over this job again.
-
-To re-enable the GitHub Actions workflow later:
-
-1. In GitHub, open repository **Settings**.
-2. Go to **Secrets and variables**.
-3. Add an Actions secret named `OPENAI_API_KEY`.
-4. Optionally add an Actions variable named `OPENAI_FOOD_ANALYSIS_MODEL`; otherwise the workflow uses `gpt-4.1-mini`.
-
-The workflow scans recent `/data` JSON files and matching `/photos` files, estimates the meal or snack name and calories, removes dated JSON/photos older than one month, rebuilds `data/codex-food-summary.json`, then commits the updated files back into the repository.
-
-Analysis note: when this workflow runs, food photos and related notes are sent to OpenAI for analysis. Keep workflow secrets private.
+Run the workflow manually on `main` to test the model with temporary sample data before processing real logs. A failed analysis prevents publication. Correct missing photos or configuration errors and run again. The next successful run also catches up on outstanding entries within the 31-day window.
 
 ## Weekly Codex Analysis
 
