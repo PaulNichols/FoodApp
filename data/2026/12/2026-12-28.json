@@ -54,17 +54,17 @@
         "itemName": "Man Shake + 2 scoops WPI protein",
         "calories": 327,
         "nutrition": {
-          "proteinGrams": 53.4,
+          "proteinGrams": 53,
           "carbohydrateGrams": 11.7,
           "fatGrams": 4.3,
           "sugarGrams": 4.1,
           "fibreGrams": 6.9
         },
         "confidence": "high",
-        "source": "codex",
-        "notes": "Man Shake 56 g serving (203 Cal) plus WPI 2 scoops / 30 g (124 Cal).",
-        "updatedAt": "2026-12-27T21:42:35.197Z",
-        "inputHash": "codex:breakfast:man-shake-wpi:v3-man-shake-label"
+        "source": "openai",
+        "notes": "Used the explicit default serving and calories from context. Estimated from listed nutrition for 1 Man Shake serving plus 2 scoops WPI. No photo provided.",
+        "updatedAt": "2026-12-28T21:00:50.296Z",
+        "inputHash": "2d88f6f01c246161c73213284175269913d95c8d94dbf9aa2b2f15ba70bf88c1"
       }
     },
     {
@@ -88,7 +88,23 @@
         "cacao nibs: 1 tsp",
         "plant sterol powder: 1 tsp optional",
         "Default lunch shake calories: 600 Cal"
-      ]
+      ],
+      "analysis": {
+        "itemName": "Toast with pâté, chocolate orange, panettone, cheese, ready salted crisps",
+        "calories": 950,
+        "nutrition": {
+          "proteinGrams": 16,
+          "carbohydrateGrams": 95,
+          "fatGrams": 55,
+          "sugarGrams": 25,
+          "fibreGrams": 6
+        },
+        "confidence": "low",
+        "source": "openai",
+        "notes": "Estimated from the written note only. Portion sizes are vague, so this is a conservative rough estimate for the described serving.",
+        "updatedAt": "2026-12-28T21:00:50.296Z",
+        "inputHash": "f576ca3dbee0472417300374f1d6cc96eb80a81925fd7b3769046688622a48b3"
+      }
     },
     {
       "slot": "evening-meal",
@@ -124,7 +140,23 @@
       "id": "snack-1",
       "servingDescription": "",
       "notes": "Protein bar",
-      "photoPath": null
+      "photoPath": null,
+      "analysis": {
+        "itemName": "Protein bar",
+        "calories": 200,
+        "nutrition": {
+          "proteinGrams": 20,
+          "carbohydrateGrams": 20,
+          "fatGrams": 7,
+          "sugarGrams": 2,
+          "fibreGrams": 7
+        },
+        "confidence": "low",
+        "source": "openai",
+        "notes": "Generic protein bar estimate from the note only. Actual brand and bar size could change calories and macros materially.",
+        "updatedAt": "2026-12-28T21:00:50.296Z",
+        "inputHash": "6653c3590869607074a28818ca3e47711be42bec29db0b07b601ddc89fd5a776"
+      }
     }
   ],
   "waterIntake": {
@@ -157,5 +189,5 @@
   },
   "dailyNotes": "",
   "createdAt": "2026-12-27T21:42:35.197Z",
-  "updatedAt": "2026-12-28T12:31:06+10:00"
+  "updatedAt": "2026-12-28T21:00:50.296Z"
 }

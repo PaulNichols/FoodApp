@@ -57,14 +57,14 @@
           "proteinGrams": 53.4,
           "carbohydrateGrams": 11.7,
           "fatGrams": 4.3,
-          "sugarGrams": 4.1,
+          "sugarGrams": 3.8,
           "fibreGrams": 6.9
         },
         "confidence": "high",
-        "source": "codex",
-        "notes": "Label-based default: Man Shake 56 g serving = 203 Cal plus WPI 2 scoops/30 g = 124 Cal.",
-        "updatedAt": "2026-12-28T12:27:36+10:00",
-        "inputHash": "codex:breakfast:man-shake-wpi:v3-man-shake-label"
+        "source": "openai",
+        "notes": "Used the default serving from the entry context. Calories and macros are estimated from the provided ingredient nutrition; no photo was supplied.",
+        "updatedAt": "2026-12-28T21:00:48.164Z",
+        "inputHash": "d5eee3f4175e61436c74911827b73c53f2b6e439eb743f4e30e9dbca4fa72d6a"
       }
     },
     {
@@ -93,17 +93,17 @@
         "itemName": "Paul's lunch shake",
         "calories": 600,
         "nutrition": {
-          "proteinGrams": 27,
-          "carbohydrateGrams": 40,
-          "fatGrams": 25,
-          "sugarGrams": 8,
-          "fibreGrams": 15
+          "proteinGrams": null,
+          "carbohydrateGrams": null,
+          "fatGrams": null,
+          "sugarGrams": null,
+          "fibreGrams": null
         },
-        "confidence": "medium",
-        "source": "codex",
-        "notes": "User-confirmed default lunch shake calories: 600 Cal for the saved recipe quantities.",
-        "updatedAt": "2026-12-28T12:27:36+10:00",
-        "inputHash": "codex:lunch:paul-lunch-shake:v4-user-confirmed-600-cal"
+        "confidence": "high",
+        "source": "openai",
+        "notes": "Used the default lunch shake calories in the context. Ingredient list suggests a mixed smoothie, but exact macros were not provided so nutrition is left null.",
+        "updatedAt": "2026-12-28T21:00:48.164Z",
+        "inputHash": "a474df84e80287872adca736d24fb5897a0b3187e1448c904504749a3675cd39"
       }
     },
     {
@@ -140,14 +140,14 @@
           "proteinGrams": 53.4,
           "carbohydrateGrams": 11.7,
           "fatGrams": 4.3,
-          "sugarGrams": 4.1,
+          "sugarGrams": 3.8,
           "fibreGrams": 6.9
         },
         "confidence": "high",
-        "source": "codex",
-        "notes": "Label-based default: Man Shake 56 g serving = 203 Cal plus WPI 2 scoops/30 g = 124 Cal.",
-        "updatedAt": "2026-12-28T12:27:36+10:00",
-        "inputHash": "codex:evening-meal:man-shake-wpi:v3-man-shake-label"
+        "source": "openai",
+        "notes": "Used the default serving from the entry context. Calories and macros are estimated from the provided ingredient nutrition; no photo was supplied.",
+        "updatedAt": "2026-12-28T21:00:48.164Z",
+        "inputHash": "c8767f1c1a34295213fbb52986d61c11392012a0cfabc67def2034665dc74535"
       }
     }
   ],
@@ -182,5 +182,5 @@
   },
   "dailyNotes": "",
   "createdAt": "2026-12-28T12:27:36+10:00",
-  "updatedAt": "2026-12-28T12:29:28+10:00"
+  "updatedAt": "2026-12-28T21:00:48.164Z"
 }
