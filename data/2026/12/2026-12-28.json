@@ -62,8 +62,8 @@
         },
         "confidence": "high",
         "source": "codex",
-        "notes": "Label-based default: Man Shake 56 g serving = 203 Cal plus WPI 2 scoops/30 g = 124 Cal.",
-        "updatedAt": "2026-12-28T12:26:53+10:00",
+        "notes": "Man Shake 56 g serving (203 Cal) plus WPI 2 scoops / 30 g (124 Cal).",
+        "updatedAt": "2026-12-27T21:42:35.197Z",
         "inputHash": "codex:breakfast:man-shake-wpi:v3-man-shake-label"
       }
     },
@@ -72,9 +72,9 @@
       "label": "Lunch",
       "templateId": "paul-lunch-shake",
       "templateName": "Paul's lunch shake",
-      "usedDefault": true,
+      "usedDefault": false,
       "servingDescription": "",
-      "notes": "",
+      "notes": "Two slices of toast with pâté, some chocolate orange, a very large chunk of panettone, a chunk of cheese, and a large pack of ready salted crisps.",
       "photoPath": null,
       "ingredients": [
         "spinach or kale: 1 cup",
@@ -88,30 +88,14 @@
         "cacao nibs: 1 tsp",
         "plant sterol powder: 1 tsp optional",
         "Default lunch shake calories: 600 Cal"
-      ],
-      "analysis": {
-        "itemName": "Paul's lunch shake",
-        "calories": 600,
-        "nutrition": {
-          "proteinGrams": 27,
-          "carbohydrateGrams": 40,
-          "fatGrams": 25,
-          "sugarGrams": 8,
-          "fibreGrams": 15
-        },
-        "confidence": "medium",
-        "source": "codex",
-        "notes": "User-confirmed default lunch shake calories: 600 Cal for the saved recipe quantities.",
-        "updatedAt": "2026-12-28T12:26:53+10:00",
-        "inputHash": "codex:lunch:paul-lunch-shake:v4-user-confirmed-600-cal"
-      }
+      ]
     },
     {
       "slot": "evening-meal",
       "label": "Evening meal",
       "templateId": "man-shake-wpi",
       "templateName": "Man Shake + 2 scoops WPI protein",
-      "usedDefault": true,
+      "usedDefault": false,
       "servingDescription": "",
       "notes": "",
       "photoPath": null,
@@ -132,26 +116,17 @@
         "WPI protein per 30 g serving: 1.8 g fat, 1.5 g saturated fat",
         "WPI protein per 30 g serving: 1.8 g carbohydrate, 1.8 g sugars/lactose",
         "WPI protein per 30 g serving: 0 g fibre, 93 mg sodium, 123 mg calcium"
-      ],
-      "analysis": {
-        "itemName": "Man Shake + 2 scoops WPI protein",
-        "calories": 327,
-        "nutrition": {
-          "proteinGrams": 53.4,
-          "carbohydrateGrams": 11.7,
-          "fatGrams": 4.3,
-          "sugarGrams": 4.1,
-          "fibreGrams": 6.9
-        },
-        "confidence": "high",
-        "source": "codex",
-        "notes": "Label-based default: Man Shake 56 g serving = 203 Cal plus WPI 2 scoops/30 g = 124 Cal.",
-        "updatedAt": "2026-12-28T12:26:53+10:00",
-        "inputHash": "codex:evening-meal:man-shake-wpi:v3-man-shake-label"
-      }
+      ]
     }
   ],
-  "snacks": [],
+  "snacks": [
+    {
+      "id": "snack-1",
+      "servingDescription": "",
+      "notes": "Protein bar",
+      "photoPath": null
+    }
+  ],
   "waterIntake": {
     "entries": [
       {
@@ -164,7 +139,7 @@
         "id": "water-bottle",
         "label": "Bottle of water",
         "amountMl": "700",
-        "consumed": true
+        "consumed": false
       },
       {
         "id": "agemate",
@@ -181,6 +156,6 @@
     ]
   },
   "dailyNotes": "",
-  "createdAt": "2026-12-28T12:26:53+10:00",
-  "updatedAt": "2026-12-28T12:26:57+10:00"
+  "createdAt": "2026-12-27T21:42:35.197Z",
+  "updatedAt": "2026-12-28T12:29:13+10:00"
 }
