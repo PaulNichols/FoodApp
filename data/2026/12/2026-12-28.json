@@ -150,12 +150,12 @@
       {
         "id": "water-glass",
         "label": "Glass of water",
-        "amountMl": "400",
+        "amountMl": "800",
         "consumed": true
       }
     ]
   },
   "dailyNotes": "",
   "createdAt": "2026-12-27T21:42:35.197Z",
-  "updatedAt": "2026-12-28T12:29:13+10:00"
+  "updatedAt": "2026-12-28T12:31:06+10:00"
 }
