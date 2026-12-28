@@ -74,7 +74,7 @@
       "templateName": "Paul's lunch shake",
       "usedDefault": false,
       "servingDescription": "",
-      "notes": "",
+      "notes": "Two slices of toast with pâté, some chocolate orange, a very large chunk of panettone, a chunk of cheese, and a large pack of ready salted crisps.",
       "photoPath": null,
       "ingredients": [
         "spinach or kale: 1 cup",
@@ -150,5 +150,5 @@
   },
   "dailyNotes": "",
   "createdAt": "2026-12-27T21:42:35.197Z",
-  "updatedAt": "2026-12-27T21:44:00.431Z"
+  "updatedAt": "2026-12-28T02:26:27.208Z"
 }
