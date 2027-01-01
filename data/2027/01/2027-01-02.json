@@ -28,7 +28,7 @@
       "label": "Breakfast",
       "templateId": "man-shake-wpi",
       "templateName": "Man Shake + 2 scoops WPI protein",
-      "usedDefault": false,
+      "usedDefault": true,
       "servingDescription": "",
       "notes": "",
       "photoPath": null,
@@ -134,5 +134,5 @@
   },
   "dailyNotes": "",
   "createdAt": "2027-01-01T23:08:53.812Z",
-  "updatedAt": "2027-01-01T23:08:53.812Z"
+  "updatedAt": "2027-01-01T23:39:03.000Z"
 }
