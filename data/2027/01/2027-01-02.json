@@ -57,9 +57,9 @@
       "templateId": "paul-lunch-shake",
       "templateName": "Paul's lunch shake",
       "usedDefault": false,
-      "servingDescription": "",
-      "notes": "",
-      "photoPath": null,
+      "servingDescription": "1½ serves of Coles birthday cake (90 g)",
+      "notes": "Cake, 1½ × 60 g serves at 232 Cal each.",
+      "photoPath": "photos/2027/01/2027-01-02/lunch-cake-label.jpg",
       "ingredients": [
         "spinach or kale: 1 cup",
         "avocado: 1/2",
@@ -72,7 +72,22 @@
         "cacao nibs: 1 tsp",
         "plant sterol powder: 1 tsp optional",
         "Default lunch shake calories: 600 Cal"
-      ]
+      ],
+      "analysis": {
+        "itemName": "Coles birthday cake",
+        "calories": 348,
+        "nutrition": {
+          "proteinGrams": 2.4,
+          "carbohydrateGrams": 55.8,
+          "fatGrams": 12,
+          "sugarGrams": 43.05,
+          "fibreGrams": 2.4
+        },
+        "confidence": "high",
+        "source": "manual",
+        "notes": "From the pack: 1.5 × 232 Cal = 348 Cal. Fibre based on 2.7 g per 100 g; sodium 216 mg for 90 g.",
+        "updatedAt": "2027-01-02T03:40:30.310Z"
+      }
     },
     {
       "slot": "evening-meal",
@@ -146,5 +161,5 @@
   },
   "dailyNotes": "",
   "createdAt": "2027-01-01T23:08:53.812Z",
-  "updatedAt": "2027-01-02T02:50:27.229Z"
+  "updatedAt": "2027-01-02T03:40:30.310Z"
 }
