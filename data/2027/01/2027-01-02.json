@@ -2,21 +2,21 @@
   "date": "2027-01-02",
   "timezone": "Australia/Brisbane",
   "supplements": {
-    "morningSupplementsTaken": false,
+    "morningSupplementsTaken": true,
     "items": [
       {
         "name": "Creatine",
-        "taken": false,
+        "taken": true,
         "notes": ""
       },
       {
         "name": "AgeMate",
-        "taken": false,
+        "taken": true,
         "notes": ""
       },
       {
         "name": "Collagen peptides",
-        "taken": false,
+        "taken": true,
         "notes": ""
       }
     ],
@@ -137,7 +137,7 @@
         "id": "agemate",
         "label": "AgeMate",
         "amountMl": "240",
-        "consumed": false
+        "consumed": true
       },
       {
         "id": "water-glass",
@@ -156,10 +156,16 @@
         "label": "Pint of water",
         "amountMl": "568",
         "consumed": true
+      },
+      {
+        "id": "coffee-2",
+        "label": "Large coffee",
+        "amountMl": "400",
+        "consumed": true
       }
     ]
   },
   "dailyNotes": "",
   "createdAt": "2027-01-01T23:08:53.812Z",
-  "updatedAt": "2027-01-02T03:40:30.310Z"
+  "updatedAt": "2027-01-02T03:46:02.808Z"
 }
