@@ -95,8 +95,8 @@
       "templateId": "man-shake-wpi",
       "templateName": "Man Shake + 2 scoops WPI protein",
       "usedDefault": false,
-      "servingDescription": "",
-      "notes": "",
+      "servingDescription": "Calamari starter, 300 g porterhouse steak with vegetables and chips, then lemon tart.",
+      "notes": "Steak weight from the menu. Other portion sizes not specified.",
       "photoPath": null,
       "ingredients": [
         "Man Shake serving: 56 g",
@@ -173,5 +173,5 @@
   },
   "dailyNotes": "",
   "createdAt": "2027-01-01T23:08:53.812Z",
-  "updatedAt": "2027-01-02T06:23:37.564Z"
+  "updatedAt": "2027-01-02T09:26:26.883Z"
 }
