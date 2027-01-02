@@ -162,10 +162,16 @@
         "label": "Large coffee",
         "amountMl": "400",
         "consumed": true
+      },
+      {
+        "id": "water-glass-4",
+        "label": "Small glass of water",
+        "amountMl": "200",
+        "consumed": true
       }
     ]
   },
   "dailyNotes": "",
   "createdAt": "2027-01-01T23:08:53.812Z",
-  "updatedAt": "2027-01-02T03:46:02.808Z"
+  "updatedAt": "2027-01-02T06:23:37.564Z"
 }
