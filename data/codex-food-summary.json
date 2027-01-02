@@ -1,42 +1,257 @@
 {
   "schemaVersion": 1,
-  "sourceUpdatedAt": "2026-12-28T21:00:50.296Z",
+  "sourceUpdatedAt": "2027-01-02T17:00:40.611Z",
   "timezone": "Australia/Brisbane",
   "source": "FoodApp repository data",
   "window": {
     "days": 31,
-    "startDate": "2026-12-03",
-    "endDate": "2027-01-02"
+    "startDate": "2026-12-04",
+    "endDate": "2027-01-03"
   },
   "totals": {
-    "loggedDays": 2,
-    "missingDays": 29,
-    "supplementCompleteDays": 2,
-    "defaultMealCount": 4,
-    "replacedMealCount": 2,
+    "loggedDays": 3,
+    "missingDays": 28,
+    "supplementCompleteDays": 3,
+    "defaultMealCount": 5,
+    "replacedMealCount": 4,
     "snackCount": 1,
-    "photoCount": 0,
-    "waterMl": 3180,
-    "daysWithWaterEstimate": 2,
-    "estimatedCalories": 2731,
+    "photoCount": 1,
+    "waterMl": 6124,
+    "daysWithWaterEstimate": 3,
+    "estimatedCalories": 5176,
     "nutrition": {
-      "proteinGrams": 195.8,
-      "carbohydrateGrams": 150.1,
-      "fatGrams": 74.9,
-      "sugarGrams": 38.7,
-      "fibreGrams": 33.7
+      "proteinGrams": 337.6,
+      "carbohydrateGrams": 325.6,
+      "fatGrams": 191.2,
+      "sugarGrams": 113.9,
+      "fibreGrams": 52
     },
-    "daysWithEstimatedCalories": 2,
-    "manualAnalysisItems": 0,
-    "openAiAnalysisItems": 6,
+    "daysWithEstimatedCalories": 3,
+    "manualAnalysisItems": 1,
+    "openAiAnalysisItems": 8,
     "codexAnalysisItems": 0,
     "unanalysedItems": 1,
     "daysWithDailyNotes": 0
   },
   "days": [
     {
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "logged": false
+    },
+    {
+      "date": "2027-01-02",
+      "logged": true,
+      "updatedAt": "2027-01-02T17:00:40.611Z",
+      "supplements": {
+        "morningSupplementsTaken": true,
+        "takenCount": 3,
+        "totalCount": 3,
+        "complete": true,
+        "missedItems": [],
+        "notesPresent": false
+      },
+      "meals": [
+        {
+          "slot": "breakfast",
+          "label": "Breakfast",
+          "usedDefault": true,
+          "templateName": "Man Shake + 2 scoops WPI protein",
+          "ingredients": [
+            "Man Shake serving: 56 g",
+            "Man Shake per 56 g serving: 203 Cal (850 kJ)",
+            "Man Shake per 56 g serving: 29.4 g protein",
+            "Man Shake per 56 g serving: 2.5 g fat, 2.0 g saturated fat",
+            "Man Shake per 56 g serving: 9.9 g carbohydrate, 2.3 g sugars",
+            "Man Shake per 56 g serving: 6.9 g dietary fibre",
+            "Man Shake per 56 g serving: 160 mg sodium, 40 mg potassium",
+            "Man Shake per 56 g serving: 400 mg calcium, 3.3 mg iron, 130 mg magnesium",
+            "Man Shake per 56 g serving: 380 mg phosphorus, 4.8 mg zinc",
+            "Default Man Shake + WPI calories: 327 Cal (203 Cal Man Shake + 124 Cal WPI)",
+            "WPI protein serving: 2 scoops = 30 g",
+            "WPI protein per 30 g serving: 124 Cal (519 kJ)",
+            "WPI protein per 30 g serving: 24 g protein",
+            "WPI protein per 30 g serving: 1.8 g fat, 1.5 g saturated fat",
+            "WPI protein per 30 g serving: 1.8 g carbohydrate, 1.8 g sugars/lactose",
+            "WPI protein per 30 g serving: 0 g fibre, 93 mg sodium, 123 mg calcium"
+          ],
+          "servingDetailPresent": false,
+          "hasNotes": false,
+          "hasPhoto": false,
+          "analysis": {
+            "itemName": "Man Shake + 2 scoops WPI protein",
+            "calories": 327,
+            "nutrition": {
+              "proteinGrams": 53.4,
+              "carbohydrateGrams": 11.7,
+              "fatGrams": 4.3,
+              "sugarGrams": 4.1,
+              "fibreGrams": 6.9
+            },
+            "confidence": "high",
+            "source": "openai",
+            "notesPresent": true,
+            "updatedAt": "2027-01-02T17:00:40.610Z"
+          }
+        },
+        {
+          "slot": "lunch",
+          "label": "Lunch",
+          "usedDefault": false,
+          "templateName": "Paul's lunch shake",
+          "ingredients": [
+            "spinach or kale: 1 cup",
+            "avocado: 1/2",
+            "frozen mixed berries: 1/2 cup",
+            "oats: 1/4 cup",
+            "ground flaxseeds or walnuts: 2 tbsp",
+            "protein powder: 1 scoop",
+            "soy milk: 1 cup",
+            "cinnamon powder: 1/2 tsp",
+            "cacao nibs: 1 tsp",
+            "plant sterol powder: 1 tsp optional",
+            "Default lunch shake calories: 600 Cal"
+          ],
+          "servingDetailPresent": true,
+          "hasNotes": true,
+          "hasPhoto": true,
+          "analysis": {
+            "itemName": "Coles birthday cake",
+            "calories": 348,
+            "nutrition": {
+              "proteinGrams": 2.4,
+              "carbohydrateGrams": 55.8,
+              "fatGrams": 12,
+              "sugarGrams": 43.1,
+              "fibreGrams": 2.4
+            },
+            "confidence": "high",
+            "source": "manual",
+            "notesPresent": true,
+            "updatedAt": "2027-01-02T03:40:30.310Z"
+          }
+        },
+        {
+          "slot": "evening-meal",
+          "label": "Evening meal",
+          "usedDefault": false,
+          "templateName": "Man Shake + 2 scoops WPI protein",
+          "ingredients": [
+            "Man Shake serving: 56 g",
+            "Man Shake per 56 g serving: 203 Cal (850 kJ)",
+            "Man Shake per 56 g serving: 29.4 g protein",
+            "Man Shake per 56 g serving: 2.5 g fat, 2.0 g saturated fat",
+            "Man Shake per 56 g serving: 9.9 g carbohydrate, 2.3 g sugars",
+            "Man Shake per 56 g serving: 6.9 g dietary fibre",
+            "Man Shake per 56 g serving: 160 mg sodium, 40 mg potassium",
+            "Man Shake per 56 g serving: 400 mg calcium, 3.3 mg iron, 130 mg magnesium",
+            "Man Shake per 56 g serving: 380 mg phosphorus, 4.8 mg zinc",
+            "Default Man Shake + WPI calories: 327 Cal (203 Cal Man Shake + 124 Cal WPI)",
+            "WPI protein serving: 2 scoops = 30 g",
+            "WPI protein per 30 g serving: 124 Cal (519 kJ)",
+            "WPI protein per 30 g serving: 24 g protein",
+            "WPI protein per 30 g serving: 1.8 g fat, 1.5 g saturated fat",
+            "WPI protein per 30 g serving: 1.8 g carbohydrate, 1.8 g sugars/lactose",
+            "WPI protein per 30 g serving: 0 g fibre, 93 mg sodium, 123 mg calcium"
+          ],
+          "servingDetailPresent": true,
+          "hasNotes": true,
+          "hasPhoto": false,
+          "analysis": {
+            "itemName": "Calamari starter, 300 g porterhouse steak with vegetables and chips, lemon tart",
+            "calories": 1770,
+            "nutrition": {
+              "proteinGrams": 86,
+              "carbohydrateGrams": 108,
+              "fatGrams": 100,
+              "sugarGrams": 28,
+              "fibreGrams": 9
+            },
+            "confidence": "medium",
+            "source": "openai",
+            "notesPresent": true,
+            "updatedAt": "2027-01-02T17:00:40.611Z"
+          }
+        }
+      ],
+      "snackCount": 0,
+      "snacks": [],
+      "photoCount": 1,
+      "waterIntake": {
+        "totalMl": 2944,
+        "entries": [
+          {
+            "id": "coffee",
+            "label": "Large coffee",
+            "amountMl": "400",
+            "consumed": true,
+            "parsedMl": 400
+          },
+          {
+            "id": "water-bottle",
+            "label": "Bottle of water",
+            "amountMl": "700",
+            "consumed": false,
+            "parsedMl": null
+          },
+          {
+            "id": "agemate",
+            "label": "AgeMate",
+            "amountMl": "240",
+            "consumed": true,
+            "parsedMl": 240
+          },
+          {
+            "id": "water-glass",
+            "label": "Pint of water",
+            "amountMl": "568",
+            "consumed": true,
+            "parsedMl": 568
+          },
+          {
+            "id": "water-glass-2",
+            "label": "Pint of water",
+            "amountMl": "568",
+            "consumed": true,
+            "parsedMl": 568
+          },
+          {
+            "id": "water-glass-3",
+            "label": "Pint of water",
+            "amountMl": "568",
+            "consumed": true,
+            "parsedMl": 568
+          },
+          {
+            "id": "coffee-2",
+            "label": "Large coffee",
+            "amountMl": "400",
+            "consumed": true,
+            "parsedMl": 400
+          },
+          {
+            "id": "water-glass-4",
+            "label": "Small glass of water",
+            "amountMl": "200",
+            "consumed": true,
+            "parsedMl": 200
+          }
+        ]
+      },
+      "estimatedCalories": 2445,
+      "nutrition": {
+        "proteinGrams": 141.8,
+        "carbohydrateGrams": 175.5,
+        "fatGrams": 116.3,
+        "sugarGrams": 75.2,
+        "fibreGrams": 18.3
+      },
+      "dailyNotesPresent": false,
+      "analysis": {
+        "manualItems": 1,
+        "openAiItems": 2,
+        "codexItems": 0,
+        "unanalysedItems": 0
+      }
     },
     {
       "date": "2027-01-01",
@@ -540,10 +755,6 @@
     },
     {
       "date": "2026-12-04",
-      "logged": false
-    },
-    {
-      "date": "2026-12-03",
       "logged": false
     }
   ]

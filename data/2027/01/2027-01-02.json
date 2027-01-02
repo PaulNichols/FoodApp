@@ -49,7 +49,23 @@
         "WPI protein per 30 g serving: 1.8 g fat, 1.5 g saturated fat",
         "WPI protein per 30 g serving: 1.8 g carbohydrate, 1.8 g sugars/lactose",
         "WPI protein per 30 g serving: 0 g fibre, 93 mg sodium, 123 mg calcium"
-      ]
+      ],
+      "analysis": {
+        "itemName": "Man Shake + 2 scoops WPI protein",
+        "calories": 327,
+        "nutrition": {
+          "proteinGrams": 53.4,
+          "carbohydrateGrams": 11.7,
+          "fatGrams": 4.3,
+          "sugarGrams": 4.1,
+          "fibreGrams": 6.9
+        },
+        "confidence": "high",
+        "source": "openai",
+        "notes": "Used the provided default serving. Nutrition estimated from the supplied product values.",
+        "updatedAt": "2027-01-02T17:00:40.610Z",
+        "inputHash": "0633aef58c7612734466f23d22e61e1389aef873fcc6c50be645be6aca476965"
+      }
     },
     {
       "slot": "lunch",
@@ -115,7 +131,23 @@
         "WPI protein per 30 g serving: 1.8 g fat, 1.5 g saturated fat",
         "WPI protein per 30 g serving: 1.8 g carbohydrate, 1.8 g sugars/lactose",
         "WPI protein per 30 g serving: 0 g fibre, 93 mg sodium, 123 mg calcium"
-      ]
+      ],
+      "analysis": {
+        "itemName": "Calamari starter, 300 g porterhouse steak with vegetables and chips, lemon tart",
+        "calories": 1770,
+        "nutrition": {
+          "proteinGrams": 86,
+          "carbohydrateGrams": 108,
+          "fatGrams": 100,
+          "sugarGrams": 28,
+          "fibreGrams": 9
+        },
+        "confidence": "medium",
+        "source": "openai",
+        "notes": "Estimated from the described menu items and stated steak weight. Portions for calamari, sides, and dessert were not specified, so this is a conservative approximation.",
+        "updatedAt": "2027-01-02T17:00:40.611Z",
+        "inputHash": "9b9066c9a994578ab08e49e60eae55ea8ad173483964bf139e599f3c203155fe"
+      }
     }
   ],
   "snacks": [],
@@ -173,5 +205,5 @@
   },
   "dailyNotes": "",
   "createdAt": "2027-01-01T23:08:53.812Z",
-  "updatedAt": "2027-01-02T09:26:26.883Z"
+  "updatedAt": "2027-01-02T17:00:40.611Z"
 }
