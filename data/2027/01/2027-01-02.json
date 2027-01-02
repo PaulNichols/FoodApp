@@ -129,10 +129,16 @@
         "label": "Pint of water",
         "amountMl": "568",
         "consumed": true
+      },
+      {
+        "id": "water-glass-2",
+        "label": "Pint of water",
+        "amountMl": "568",
+        "consumed": true
       }
     ]
   },
   "dailyNotes": "",
   "createdAt": "2027-01-01T23:08:53.812Z",
-  "updatedAt": "2027-01-01T23:39:03.000Z"
+  "updatedAt": "2027-01-02T00:18:02.000Z"
 }
